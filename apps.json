@@ -1,0 +1,33 @@
+{
+  "_note": "Minimal public app registry. Drives the KB_APPS nav array via scripts/update_nav.py. Order here is the order apps appear within their group in the Apps dropdown and on the hub page. Sensitive metadata (privacy class, data source notes) lives in apps.local.json, gitignored — see apps.local.json.example.",
+  "groups": [
+    "Personal Systems Suite",
+    "Quizzes & Utilities",
+    "Project Dashboards",
+    "Showcase Demos"
+  ],
+  "apps": [
+    { "repo": "systems-catalog-explorer-web", "name": "Systems Catalog Explorer", "group": "Personal Systems Suite" },
+    { "repo": "tool-inventory-browser-web", "name": "Tool Inventory Browser", "group": "Personal Systems Suite" },
+    { "repo": "snippet-launcher-web", "name": "Snippet & Shortcut Launcher", "group": "Personal Systems Suite" },
+    { "repo": "product-income-calculator-web", "name": "Product / Income Calculator", "group": "Personal Systems Suite" },
+    { "repo": "food-inventory-web", "name": "Food Inventory", "group": "Personal Systems Suite" },
+    { "repo": "quick-capture-web", "name": "Quick Capture", "group": "Personal Systems Suite" },
+    { "repo": "journal-web", "name": "Journal", "group": "Personal Systems Suite" },
+    { "repo": "powerbi-quiz", "name": "Quiz Arcade", "group": "Quizzes & Utilities" },
+    { "repo": "ai-studio-renamer", "name": "AI Studio Renamer", "group": "Quizzes & Utilities" },
+    { "repo": "pm-dashboard", "name": "PM Dashboard", "group": "Project Dashboards" },
+    { "repo": "portfolio-dashboard", "name": "Portfolio Dashboard", "group": "Project Dashboards" },
+    { "repo": "wbs-portfolio", "name": "WBS Portfolio", "group": "Project Dashboards" },
+    { "repo": "sacrifice-metrics", "name": "Sacrifice Metrics", "group": "Project Dashboards" },
+    { "repo": "asset-hub-web", "name": "Asset Management System", "group": "Showcase Demos" },
+    { "repo": "project-portfolio-manager-web", "name": "Project Portfolio Manager", "group": "Showcase Demos" },
+    { "repo": "sprint-planner-web", "name": "Agile Sprint Manager", "group": "Showcase Demos" },
+    { "repo": "landlord-risk-manager-web", "name": "Property Risk Manager", "group": "Showcase Demos" },
+    { "repo": "learning-hub-web", "name": "Learning & Media Tracker", "group": "Showcase Demos" },
+    { "repo": "ai-wealth-framework-web", "name": "AI Business Framework", "group": "Showcase Demos" },
+    { "repo": "rss-feed-reader-web", "name": "RSS Feed Reader", "group": "Showcase Demos" },
+    { "repo": "flourishing-life-web", "name": "Personal Growth Tracker", "group": "Showcase Demos" },
+    { "repo": "phase-system-manager-web", "name": "Phase System Manager", "group": "Showcase Demos" }
+  ]
+}

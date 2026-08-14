@@ -1,0 +1,20 @@
+{
+  "_note": "Copy this to apps.local.json (gitignored) and fill in per-app. Never committed — this is where privacy classification and data-source notes live, since those can reveal which apps mirror sensitive personal data and which Airtable bases they're drawn from. Keys are repo slugs matching apps.json.",
+  "apps": {
+    "journal-web": {
+      "privacyClass": "fictional-mirror",
+      "dataSource": "Airtable base 'Personal - Journal 2025' — schema only, no real records. See references/privacy-classification.md.",
+      "notes": "Habit list generalized/softened from the real schema (quit-smoking/quit-drinking style habits replaced with generic wellness habits)."
+    },
+    "food-inventory-web": {
+      "privacyClass": "features-only",
+      "dataSource": "none — perishable/private inventory data, feature-only build, no real data shipped.",
+      "notes": ""
+    },
+    "systems-catalog-explorer-web": {
+      "privacyClass": "real-data-public",
+      "dataSource": "Airtable base 'Utility - Systems' (appeL8wtbYB7KOdb6) — real, approved for public sharing.",
+      "notes": "Curated superset of raw Airtable links; synced back after curation."
+    }
+  }
+}
